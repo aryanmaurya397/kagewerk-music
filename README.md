@@ -1,6 +1,6 @@
 # Kagewerk Music
 
-<!-- demo -->
+![Demo](demo.gif)
 
 **A music panel for Hyprland.** Press a key, type a song, and it plays, with lyrics that follow along.
 
